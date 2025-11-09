@@ -1,0 +1,24 @@
+{
+  "name": "obsidian-libreoffice",
+  "version": "0.0.1",
+  "description": "Obsidian plugin to handle LibreOffice and MS Office files.",
+  "main": "main.js",
+  "scripts": {
+    "dev": "esbuild main.ts --bundle --outfile=main.js --format=cjs --external:obsidian --watch",
+    "build": "esbuild main.ts --bundle --outfile=main.js --format=cjs --external:obsidian --minify"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.24",
+    "esbuild": "^0.27.0",
+    "obsidian": "^1.10.2-1"
+  },
+  "author": "Daniel Martling",
+  "license": "GPL-3.0-or-later",
+  "dependencies": {
+    "crelt": "^1.0.6",
+    "moment": "^2.29.4",
+    "style-mod": "^4.1.3",
+    "undici-types": "^6.21.0",
+    "w3c-keyname": "^2.2.8"
+  }
+}
